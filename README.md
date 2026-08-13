@@ -1,3 +1,5 @@
+
+
 # AI 个人日常助手项目 (AI Personal Daily Assistant)
 
 一个基于 Python 后端和 React 前端的人工智能个人日常助手项目，旨在帮助用户管理日常任务、笔记、对话，并提供智能化服务。
@@ -279,7 +281,7 @@ docker-compose up -d
 - OpenAI API
 
 **前端 (Frontend):**
-- React 18
+- React 19
 - TypeScript
 - Vite
 - Tailwind CSS
